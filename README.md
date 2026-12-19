@@ -21,7 +21,7 @@
 1. Entra a **[la última versión](https://github.com/yova03/cuycode/releases/latest)** y descarga `CuyCodeSetup-x.y.z.exe`.
 2. Ábrelo. El instalador todavía no tiene firma digital, así que Windows puede mostrar «Windows protegió su PC»: pulsa **Más información** y luego **Ejecutar de todas formas**.
 3. Deja la carpeta que propone y pulsa **Siguiente**.
-4. Marca las opciones que quieras y pulsa **Instalar**:
+4. Revisa las opciones (vienen marcadas) y pulsa **Instalar**:
    - Crear un acceso directo en el escritorio.
    - Agregar «Abrir con CuyCode» al menú del clic derecho, para abrir archivos y carpetas desde el Explorador de Windows.
    - Agregar el comando `cuycode` a la terminal, para abrir una carpeta con `cuycode .`.
@@ -78,11 +78,13 @@ Se instala solo para tu usuario, sin permisos de administrador.
 
 ## Arrastrar archivos a otros programas
 
-Arrastra un archivo desde el explorador de CuyCode a WhatsApp, al correo o a otro programa, y se adjunta el archivo de verdad, sin buscarlo en el Explorador de Windows. Dentro de CuyCode, arrastrar sigue moviendo archivos entre carpetas.
+Arrastra un archivo desde el explorador de CuyCode a WhatsApp, al correo web o a cualquier página que acepte archivos, y se adjunta el archivo de verdad, sin buscarlo en el Explorador de Windows. Dentro de CuyCode, arrastrar sigue moviendo archivos entre carpetas.
 
 ## Extensiones
 
-Las extensiones se instalan desde [Open VSX](https://open-vsx.org), el registro abierto que también usa VSCodium: abre la vista de Extensiones con `Ctrl+Shift+X`, búscala e instálala. Algunas extensiones de Microsoft no están publicadas en Open VSX; si tienes su archivo `.vsix`, instálalo desde la vista de Extensiones → `···` → **Instalar desde VSIX...**.
+Las extensiones se instalan desde [Open VSX](https://open-vsx.org), el registro abierto que también usa VSCodium: abre la vista de Extensiones con `Ctrl+Shift+X`, búscala e instálala. Algunas extensiones de Microsoft no están en Open VSX porque su licencia solo permite usarlas en Visual Studio Code.
+
+Si una extensión publica su archivo `.vsix`, instálalo desde la vista de Extensiones → `···` → **Instalar desde VSIX...**.
 
 ## Actualizaciones
 
