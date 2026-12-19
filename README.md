@@ -15,7 +15,7 @@ Necesita Windows 10 u 11 de 64 bits.
 - Visores dentro del editor: PDF (miniaturas, dos páginas, girar), Word y Excel (editables), CSV, mapas KML, KMZ y GeoJSON (también en coordenadas UTM) y planos DXF con capas.
 - Vista previa de HTML que se recarga al guardar.
 - Ctrl+clic en los nombres de archivo que muestran los programas de la terminal (Claude, Codex, git…) para abrirlos en su visor.
-- Arrastrar archivos del explorador a otros programas: WhatsApp, el correo o el Explorador de Windows.
+- Arrastrar archivos del explorador a otros programas, como WhatsApp o el correo.
 - Terminal con pestañas y divisiones, tema e iconos propios, todo en español.
 
 ## Actualizaciones
