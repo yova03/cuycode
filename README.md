@@ -1,26 +1,104 @@
-# CuyCode
+<p align="center">
+  <img src="capturas/cuy.svg" alt="" width="120">
+</p>
 
-Editor de código y documentos para Windows, hecho a partir de [VSCodium](https://vscodium.com) (MIT), con la marca cuycuy.
+<h1 align="center">CuyCode</h1>
 
-## Descargar
+<p align="center">
+  Editor de código y documentos para Windows, en español.<br>
+  Abre tus PDF, Word, Excel, mapas y planos sin salir del editor.
+</p>
 
-1. Entra a **[la última versión](https://github.com/yova03/cuycode/releases/latest)** y baja `CuyCodeSetup-x.y.z.exe`.
-2. Ábrelo. Como el instalador no está firmado, Windows puede mostrar «Windows protegió su PC»: pulsa **Más información** y luego **Ejecutar de todas formas**.
-3. Se instala solo para tu usuario, sin pedir permisos de administrador.
+<p align="center">
+  <a href="https://github.com/yova03/cuycode/releases/latest"><b>⬇ Descargar CuyCode para Windows</b></a><br>
+  <sub>Gratis · Windows 10 y 11 de 64 bits · unos 145 MB</sub>
+</p>
 
-Necesita Windows 10 u 11 de 64 bits.
+![CuyCode con un proyecto de ejemplo: código, vista previa web y terminal](capturas/principal.png)
 
-## Qué trae
+## Instalación
 
-- Visores dentro del editor: PDF (miniaturas, dos páginas, girar), Word y Excel (editables), CSV, mapas KML, KMZ y GeoJSON (también en coordenadas UTM) y planos DXF con capas.
-- Vista previa de HTML que se recarga al guardar.
-- Ctrl+clic en los nombres de archivo que muestran los programas de la terminal (Claude, Codex, git…) para abrirlos en su visor.
-- Arrastrar archivos del explorador a otros programas, como WhatsApp o el correo.
-- Terminal con pestañas y divisiones, tema e iconos propios, todo en español.
+1. Entra a **[la última versión](https://github.com/yova03/cuycode/releases/latest)** y descarga `CuyCodeSetup-x.y.z.exe`.
+2. Ábrelo. El instalador todavía no tiene firma digital, así que Windows puede mostrar «Windows protegió su PC»: pulsa **Más información** y luego **Ejecutar de todas formas**.
+3. Deja la carpeta que propone y pulsa **Siguiente**.
+4. Marca las opciones que quieras y pulsa **Instalar**:
+   - Crear un acceso directo en el escritorio.
+   - Agregar «Abrir con CuyCode» al menú del clic derecho, para abrir archivos y carpetas desde el Explorador de Windows.
+   - Agregar el comando `cuycode` a la terminal, para abrir una carpeta con `cuycode .`.
+5. Al terminar, pulsa **Finalizar** y CuyCode se abre.
+
+Se instala solo para tu usuario, sin permisos de administrador.
+
+## Qué abre
+
+| Tipo | Extensiones | Qué puedes hacer |
+|---|---|---|
+| PDF | `.pdf` | Leer con miniaturas o de dos en dos páginas, buscar, seleccionar y copiar texto, girar, modo nocturno |
+| Word | `.docx` | Ver el documento como en Word y corregir el texto en su sitio |
+| Excel | `.xlsx` `.xlsm` | Ver hojas grandes con fórmulas y editar celdas |
+| | `.xls` `.ods` | Ver |
+| Tablas | `.csv` `.tsv` | Verlas como hoja de cálculo, con búsqueda |
+| Mapas | `.kml` `.kmz` `.geojson` | Ver sobre imagen satelital; GeoJSON también en coordenadas UTM |
+| Planos | `.dxf` | Encender y apagar capas, leer coordenadas, fondo claro u oscuro |
+| Páginas web | `.html` | Vista previa que se recarga al guardar |
+| Imágenes, audio y video | `.png` `.jpg` `.gif` `.webp` `.svg` `.mp3` `.wav` `.mp4` `.webm`… | Vista previa |
+| Código y texto | Python, JavaScript, HTML, CSS, LaTeX, Markdown, JSON y muchos más | Editor con colores de sintaxis, búsqueda y reemplazo en todo el proyecto, git integrado |
+
+<table>
+  <tr>
+    <td width="50%"><img src="capturas/pdf.png" alt="Visor de PDF con dos páginas"></td>
+    <td width="50%"><img src="capturas/word.png" alt="Documento de Word abierto en CuyCode"></td>
+  </tr>
+  <tr>
+    <td align="center">PDF</td>
+    <td align="center">Word</td>
+  </tr>
+  <tr>
+    <td><img src="capturas/excel.png" alt="Hoja de Excel con una fórmula seleccionada"></td>
+    <td><img src="capturas/csv.png" alt="Archivo CSV abierto como hoja de cálculo"></td>
+  </tr>
+  <tr>
+    <td align="center">Excel</td>
+    <td align="center">CSV</td>
+  </tr>
+  <tr>
+    <td><img src="capturas/mapa.jpg" alt="Recorrido en KML sobre imagen satelital"></td>
+    <td><img src="capturas/dxf.png" alt="Plano DXF con su panel de capas"></td>
+  </tr>
+  <tr>
+    <td align="center">Mapas KML, KMZ y GeoJSON</td>
+    <td align="center">Planos DXF</td>
+  </tr>
+</table>
+
+## Terminal y agentes de IA
+
+- Pestañas y divisiones: `Ctrl+Shift+D` divide a la derecha y `Alt+Shift+D` hacia abajo.
+- **Ctrl+clic** en un nombre o una ruta de archivo que muestre cualquier programa en la terminal (Claude Code, Codex, git, Python…) lo abre en su visor, aunque la ruta tenga espacios o el archivo esté ignorado por `.gitignore`.
+
+## Arrastrar archivos a otros programas
+
+Arrastra un archivo desde el explorador de CuyCode a WhatsApp, al correo o a otro programa, y se adjunta el archivo de verdad, sin buscarlo en el Explorador de Windows. Dentro de CuyCode, arrastrar sigue moviendo archivos entre carpetas.
+
+## Extensiones
+
+Las extensiones se instalan desde [Open VSX](https://open-vsx.org), el registro abierto que también usa VSCodium: abre la vista de Extensiones con `Ctrl+Shift+X`, búscala e instálala. Algunas extensiones de Microsoft no están publicadas en Open VSX; si tienes su archivo `.vsix`, instálalo desde la vista de Extensiones → `···` → **Instalar desde VSIX...**.
 
 ## Actualizaciones
 
-CuyCode revisa una vez al día si hay una versión nueva. Si la hay, aparece **CuyCode x.y.z** en la barra de estado: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. También se puede buscar a mano desde la paleta de comandos: «CuyCode: Buscar actualizaciones».
+CuyCode revisa una vez al día si hay una versión nueva. Si la hay, aparece **CuyCode x.y.z** en la barra de estado: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. También puedes buscarla a mano desde la paleta de comandos (`Ctrl+Shift+P`): «CuyCode: Buscar actualizaciones».
+
+## Desinstalar
+
+Configuración de Windows → **Aplicaciones** → busca CuyCode → **Desinstalar**. Tus ajustes y extensiones quedan en `%APPDATA%\CuyCode` y `%USERPROFILE%\.cuycode`; bórralos si quieres empezar de cero.
+
+## Preguntas frecuentes
+
+**¿Por qué Windows dice que el instalador puede ser peligroso?**
+Porque el instalador no tiene firma digital y Windows avisa con los programas que todavía no conoce. Descárgalo siempre desde esta página.
+
+**¿Funciona en Mac o Linux?**
+Por ahora solo en Windows.
 
 ## Licencias
 
@@ -40,7 +118,8 @@ CuyCode se distribuye con licencia MIT (ver [LICENSE](LICENSE)). Incluye softwar
 | dxf-viewer 1.0.51 | MPL-2.0 · código fuente: <https://github.com/vagran/dxf-viewer> |
 | Lucide (iconos) | ISC |
 | Liberation Sans (fuente) | SIL OFL 1.1 |
+| Fuentes Foxit (de pdf.js) | BSD |
 
-Las imágenes satelitales de los mapas son de Esri (World Imagery) y se muestran con su atribución.
+Las imágenes satelitales de los mapas son de Esri (World Imagery) y se muestran con su atribución. Las capturas usan un proyecto de ejemplo.
 
 «Visual Studio Code» es una marca de Microsoft. CuyCode no está afiliado a Microsoft ni al proyecto VSCodium.
