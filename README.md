@@ -20,7 +20,7 @@ Necesita Windows 10 u 11 de 64 bits.
 
 ## Actualizaciones
 
-CuyCode revisa una vez al día si hay una versión nueva; es la única conexión que hace por su cuenta. Si la hay, aparece **CuyCode x.y.z** en la barra de estado: al pulsarlo se descarga, CuyCode se cierra, se actualiza y vuelve a abrirse con lo que tenías abierto. También se puede buscar a mano desde la paleta de comandos: «CuyCode: Buscar actualizaciones».
+CuyCode revisa una vez al día si hay una versión nueva. Si la hay, aparece **CuyCode x.y.z** en la barra de estado: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. También se puede buscar a mano desde la paleta de comandos: «CuyCode: Buscar actualizaciones».
 
 ## Licencias
 
