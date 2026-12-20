@@ -5,8 +5,8 @@
 <h1 align="center">CuyCode</h1>
 
 <p align="center">
-  Editor de código y documentos para Windows, en español.<br>
-  Abre tus PDF, Word, Excel, mapas y planos sin salir del editor.
+  Documentos y código en un solo lugar, para Windows y en español.<br>
+  Tesis, informes, expedientes, planos, mapas o programas: ábrelos, revísalos y ordénalos sin saltar de un programa a otro.
 </p>
 
 <p align="center">
@@ -15,6 +15,10 @@
 </p>
 
 ![CuyCode con un proyecto de ejemplo: código, vista previa web y terminal](capturas/principal.png)
+
+## Para quién es
+
+Para cualquier profesional que trabaja con muchos archivos a la vez: quien escribe una tesis, arma un expediente, revisa planos o programa. Abres la carpeta de tu trabajo y todo queda a mano: lees y firmas el PDF, corriges el Word, revisas el Excel, el mapa o el plano, comprimes lo que vas a enviar y, si programas, tienes el editor y la terminal al lado.
 
 ## Instalación
 
@@ -29,28 +33,31 @@
 
 Se instala solo para tu usuario, sin permisos de administrador.
 
-## Qué abre
+## Visores internos
+
+CuyCode abre estos archivos en sus propios visores, dentro del editor, sin instalar nada más:
 
 | Tipo | Extensiones | Qué puedes hacer |
 |---|---|---|
-| PDF | `.pdf` | Leer con miniaturas o de dos en dos páginas, buscar, seleccionar y copiar texto, girar, modo nocturno |
+| PDF | `.pdf` | Leer con miniaturas o de dos en dos páginas, buscar, seleccionar y copiar texto, girar y modo nocturno. Resaltar, escribir, firmar y poner una imagen, y guardar con `Ctrl+S` |
 | Word | `.docx` | Ver el documento como en Word y corregir el texto en su sitio |
 | Excel | `.xlsx` `.xlsm` | Ver hojas grandes con fórmulas y editar celdas |
 | | `.xls` `.ods` | Ver |
 | Tablas | `.csv` `.tsv` | Verlas como hoja de cálculo, con búsqueda |
 | Mapas | `.kml` `.kmz` `.geojson` | Ver sobre imagen satelital; GeoJSON también en coordenadas UTM |
 | Planos | `.dxf` | Encender y apagar capas, leer coordenadas, fondo claro u oscuro |
+| ZIP | `.zip` | Ver lo que contiene sin extraerlo, buscar dentro, abrir un archivo para verlo y sacarlo todo con «Extraer aquí» |
 | Páginas web | `.html` | Vista previa que se recarga al guardar |
 | Imágenes, audio y video | `.png` `.jpg` `.gif` `.webp` `.svg` `.mp3` `.wav` `.mp4` `.webm`… | Vista previa |
 | Código y texto | Python, JavaScript, HTML, CSS, LaTeX, Markdown, JSON y muchos más | Editor con colores de sintaxis, búsqueda y reemplazo en todo el proyecto, git integrado |
 
 <table>
   <tr>
-    <td width="50%"><img src="capturas/pdf.png" alt="Visor de PDF con dos páginas"></td>
+    <td width="50%"><img src="capturas/pdf.png" alt="PDF de dos páginas con una frase resaltada, una nota escrita y una firma"></td>
     <td width="50%"><img src="capturas/word.png" alt="Documento de Word abierto en CuyCode"></td>
   </tr>
   <tr>
-    <td align="center">PDF</td>
+    <td align="center">PDF: resaltar, escribir y firmar</td>
     <td align="center">Word</td>
   </tr>
   <tr>
@@ -69,20 +76,39 @@ Se instala solo para tu usuario, sin permisos de administrador.
     <td align="center">Mapas KML, KMZ y GeoJSON</td>
     <td align="center">Planos DXF</td>
   </tr>
+  <tr>
+    <td><img src="capturas/zip.png" alt="ZIP abierto con sus carpetas y fotos, sin extraer"></td>
+    <td><img src="capturas/archivos.png" alt="Menú del clic derecho del explorador con Abrir con su programa, Cortar, Copiar, Unir en un PDF y Comprimir en ZIP"></td>
+  </tr>
+  <tr>
+    <td align="center">ZIP sin extraer</td>
+    <td align="center">Gestor de archivos</td>
+  </tr>
 </table>
+
+Lo que abres desde un ZIP es una copia para ver: no se puede cambiar. Para editarlo, usa primero «Extraer aquí».
+
+## Gestor de archivos
+
+Con el clic derecho sobre los archivos del explorador de CuyCode:
+
+- **Abrir con su programa**: lo abre con el programa que Windows usa para ese tipo de archivo (Word, Excel, el visor de fotos…).
+- **Comprimir en ZIP**: junta lo que elegiste en un ZIP, en la misma carpeta.
+- **Extraer aquí**: saca el contenido de un ZIP en una carpeta nueva a su lado.
+- **Unir en un PDF**: junta los PDF y fotos (JPG o PNG) que elegiste, en orden por nombre, en un `PDF unido.pdf`. Cada foto va en su propia hoja A4.
+
+**Copiar y pegar con Windows.** `Ctrl+C` o `Ctrl+X` sobre un archivo del explorador de CuyCode y `Ctrl+V` en una carpeta del Explorador de Windows. También al revés: lo que copias en el Explorador de Windows se pega en CuyCode.
+
+**Arrastrar a otros programas.** Arrastra un archivo desde el explorador de CuyCode a WhatsApp, al correo web o a cualquier página que acepte archivos, y se adjunta el archivo de verdad, sin buscarlo en el Explorador de Windows. Dentro de CuyCode, arrastrar sigue moviendo archivos entre carpetas.
 
 ## Terminal y agentes de IA
 
 - Pestañas y divisiones: `Ctrl+Shift+D` divide a la derecha y `Alt+Shift+D` hacia abajo.
 - **Ctrl+clic** en un nombre o una ruta de archivo que muestre cualquier programa en la terminal (Claude Code, Codex, git, Python…) lo abre en su visor, aunque la ruta tenga espacios o el archivo esté ignorado por `.gitignore`.
 
-## Arrastrar archivos a otros programas
-
-Arrastra un archivo desde el explorador de CuyCode a WhatsApp, al correo web o a cualquier página que acepte archivos, y se adjunta el archivo de verdad, sin buscarlo en el Explorador de Windows. Dentro de CuyCode, arrastrar sigue moviendo archivos entre carpetas.
-
 ## Extensiones
 
-Las extensiones se instalan desde [Open VSX](https://open-vsx.org), el registro abierto que también usa VSCodium: abre la vista de Extensiones con `Ctrl+Shift+X`, búscala e instálala. Algunas extensiones de Microsoft no están en Open VSX porque su licencia solo permite usarlas en Visual Studio Code.
+Las extensiones se instalan desde [Open VSX](https://open-vsx.org), un registro abierto de extensiones: abre la vista de Extensiones con `Ctrl+Shift+X`, búscala e instálala. Algunas extensiones de Microsoft no están en Open VSX porque su licencia solo permite usarlas en Visual Studio Code.
 
 Si una extensión publica su archivo `.vsix`, instálalo desde la vista de Extensiones → `···` → **Instalar desde VSIX...**.
 
@@ -104,24 +130,4 @@ Por ahora solo en Windows.
 
 ## Licencias
 
-CuyCode se distribuye con licencia MIT (ver [LICENSE](LICENSE)). Incluye software de terceros, cuyas licencias van dentro de la instalación:
-
-| Componente | Licencia |
-|---|---|
-| VSCodium / Code - OSS | MIT |
-| Electron y Chromium | MIT, BSD y otras (`LICENSES.chromium.html`) |
-| pdf.js | Apache-2.0 |
-| SheetJS Community Edition | Apache-2.0 |
-| docx-preview | Apache-2.0 |
-| JSZip | MIT |
-| Leaflet | BSD-2-Clause |
-| @tmcw/togeojson | BSD-2-Clause |
-| three.js | MIT |
-| dxf-viewer 1.0.51 | MPL-2.0 · código fuente: <https://github.com/vagran/dxf-viewer> |
-| Lucide (iconos) | ISC |
-| Liberation Sans (fuente) | SIL OFL 1.1 |
-| Fuentes Foxit (de pdf.js) | BSD |
-
-Las imágenes satelitales de los mapas son de Esri (World Imagery) y se muestran con su atribución. Las capturas usan un proyecto de ejemplo.
-
-«Visual Studio Code» es una marca de Microsoft. CuyCode no está afiliado a Microsoft ni al proyecto VSCodium.
+CuyCode se distribuye con licencia MIT (ver [LICENSE](LICENSE)). Incluye software libre de terceros: la lista y sus licencias están en [TERCEROS.md](TERCEROS.md). Las capturas usan un proyecto de ejemplo.
