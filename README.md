@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/yova03/cuycode/releases/latest"><b>⬇ Descargar CuyCode para Windows</b></a><br>
-  <sub>Gratis · Windows 10 y 11 de 64 bits · unos 145 MB</sub>
+  <sub>Gratis · Windows 10 y 11 de 64 bits · unos 140 MB</sub>
 </p>
 
 ![CuyCode con un proyecto de ejemplo: código, vista previa web y terminal](capturas/principal.png)
@@ -104,15 +104,16 @@ Con el clic derecho sobre los archivos del explorador de CuyCode:
 
 ## Terminal y agentes de IA
 
-![Columna de terminales con un agente que espera respuesta y otros trabajando, junto a una presentación abierta](capturas/terminales.png)
+![Columna de terminales con un bloque de color por proyecto: unas trabajan y otras esperan respuesta](capturas/terminales.png)
 
-Si trabajas con varios agentes a la vez, la columna **Terminales** te dice de un vistazo qué hace cada uno:
+Si trabajas con varios agentes a la vez, la columna **Terminales** te dice de un vistazo en qué proyecto está cada uno y qué hace:
 
-- Cada tarjeta lleva la tarea del agente o la carpeta en la que está, en vez de repetir «powershell».
-- Punto vino: está trabajando. **Ámbar: te espera.** Verde: terminó. `Alt+Shift+T` te lleva a la siguiente que te espera.
+- **Un bloque de color por proyecto**, con sus terminales dentro. Con Claude Code, el proyecto se reconoce por los archivos que toca; en las demás, por la carpeta en la que están. Con el clic derecho en el bloque le cambias el nombre o el color.
+- Cada terminal lleva la tarea del agente o su carpeta, en vez de repetir «powershell». El aro que gira: está trabajando. **Ámbar: te espera.** Verde: un comando terminó. `Alt+Shift+T` te lleva a la siguiente que te espera.
+- **Arrastra** una terminal sobre otra para verlas juntas, o sobre otro bloque para cambiarla de proyecto. Con el clic derecho también se abre **en otra ventana**, y desde ahí vuelve cuando quieras.
+- El **+** de cada bloque abre Claude u otra terminal en la carpeta de ese proyecto. Al pie se abren con un clic Claude, Codex, OpenCode o Gemini, si los tienes instalados.
 - Si CuyCode no está a la vista y un agente termina, Windows te avisa (se apaga en el botón de paneles de la terminal).
-- Al pie se abre con un clic Claude, Codex, OpenCode o Gemini, si los tienes instalados.
-- **Retomar** lista tus conversaciones de Claude Code guardadas en el equipo; marca una o varias y cada una vuelve en su terminal. Con una sola terminal abierta la columna no se muestra: lo encuentras en la flecha junto al **+** o con `Ctrl+Shift+P` › «Retomar conversaciones de Claude».
+- **Retomar** lista tus conversaciones de Claude Code guardadas en el equipo, con su proyecto; marca una o varias y cada una vuelve en su terminal. Con una sola terminal abierta la columna no se muestra: lo encuentras en la flecha junto al **+** o con `Ctrl+Shift+P` › «Retomar conversaciones de Claude».
 - Pestañas y divisiones: `Ctrl+Shift+D` divide a la derecha y `Alt+Shift+D` hacia abajo.
 - **Ctrl+clic** en un nombre o una ruta de archivo que muestre cualquier programa en la terminal (Claude Code, Codex, git, Python…) lo abre en su visor, aunque la ruta tenga espacios o el archivo esté ignorado por `.gitignore`.
 
