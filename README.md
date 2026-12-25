@@ -140,7 +140,7 @@ Si una extensión publica su archivo `.vsix`, instálalo desde la vista de Exten
 
 ## Actualizaciones
 
-CuyCode revisa una vez al día si hay una versión nueva. Si la hay, aparece **CuyCode x.y.z** en la barra de estado: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. Tus conversaciones de Claude Code se recuperan con **Retomar**. También puedes buscarla a mano desde la paleta de comandos (`Ctrl+Shift+P`): «CuyCode: Buscar actualizaciones».
+CuyCode revisa cada 4 horas si hay una versión nueva. Si la hay, aparece el botón **Actualizar a x.y.z**, con el cuy, en la barra de abajo: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. Tus conversaciones de Claude Code se recuperan con **Retomar**. También puedes buscarla a mano desde la paleta de comandos (`Ctrl+Shift+P`): «CuyCode: Buscar actualizaciones».
 
 ## Desinstalar
 
