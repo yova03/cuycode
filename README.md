@@ -40,7 +40,8 @@ CuyCode abre estos archivos en sus propios visores, dentro del editor, sin insta
 | Tipo | Extensiones | Qué puedes hacer |
 |---|---|---|
 | PDF | `.pdf` | Leer con miniaturas o de dos en dos páginas, buscar, seleccionar y copiar texto, girar y modo nocturno. Resaltar, escribir, firmar y poner una imagen, y guardar con `Ctrl+S` |
-| Word | `.docx` | Ver el documento como en Word y corregir el texto en su sitio |
+| Word | `.docx` | Ver el documento por páginas, casi como en Word (membretes, tablas, notas, ecuaciones), y corregir el texto en su sitio |
+| PowerPoint | `.pptx` `.ppsx` | Ver las diapositivas con miniaturas y notas del orador, y buscar |
 | Excel | `.xlsx` `.xlsm` | Ver hojas grandes con fórmulas y editar celdas |
 | | `.xls` `.ods` | Ver |
 | Tablas | `.csv` `.tsv` | Verlas como hoja de cálculo, con búsqueda |
@@ -103,6 +104,15 @@ Con el clic derecho sobre los archivos del explorador de CuyCode:
 
 ## Terminal y agentes de IA
 
+![Columna de terminales con un agente que espera respuesta y otros trabajando, junto a una presentación abierta](capturas/terminales.png)
+
+Si trabajas con varios agentes a la vez, la columna **Terminales** te dice de un vistazo qué hace cada uno:
+
+- Cada tarjeta lleva la tarea del agente o la carpeta en la que está, en vez de repetir «powershell».
+- Punto vino: está trabajando. **Ámbar: te espera.** Verde: terminó. `Alt+Shift+T` te lleva a la siguiente que te espera.
+- Si CuyCode no está a la vista y un agente termina, Windows te avisa (se apaga en el botón de paneles de la terminal).
+- Al pie se abre con un clic Claude, Codex, OpenCode o Gemini, si los tienes instalados.
+- **Retomar** lista tus conversaciones de Claude Code guardadas en el equipo; marca una o varias y cada una vuelve en su terminal. Con una sola terminal abierta la columna no se muestra: lo encuentras en la flecha junto al **+** o con `Ctrl+Shift+P` › «Retomar conversaciones de Claude».
 - Pestañas y divisiones: `Ctrl+Shift+D` divide a la derecha y `Alt+Shift+D` hacia abajo.
 - **Ctrl+clic** en un nombre o una ruta de archivo que muestre cualquier programa en la terminal (Claude Code, Codex, git, Python…) lo abre en su visor, aunque la ruta tenga espacios o el archivo esté ignorado por `.gitignore`.
 
@@ -114,7 +124,7 @@ Si una extensión publica su archivo `.vsix`, instálalo desde la vista de Exten
 
 ## Actualizaciones
 
-CuyCode revisa una vez al día si hay una versión nueva. Si la hay, aparece **CuyCode x.y.z** en la barra de estado: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. También puedes buscarla a mano desde la paleta de comandos (`Ctrl+Shift+P`): «CuyCode: Buscar actualizaciones».
+CuyCode revisa una vez al día si hay una versión nueva. Si la hay, aparece **CuyCode x.y.z** en la barra de estado: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. Tus conversaciones de Claude Code se recuperan con **Retomar**. También puedes buscarla a mano desde la paleta de comandos (`Ctrl+Shift+P`): «CuyCode: Buscar actualizaciones».
 
 ## Desinstalar
 

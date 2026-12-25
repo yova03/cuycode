@@ -14,6 +14,7 @@ CuyCode se distribuye con licencia MIT (ver [LICENSE](LICENSE)) y está hecho so
 | tslib | 0BSD |
 | SheetJS Community Edition | Apache-2.0 |
 | docx-preview | Apache-2.0 |
+| @silurus/ooxml (Word, Excel y PowerPoint) | MIT · incluye MathJax (Apache-2.0), STIX Two Math (SIL OFL 1.1) y formas de LibreOffice (MPL-2.0), detalladas en `THIRD_PARTY_NOTICES.md` |
 | JSZip | MIT |
 | Leaflet | BSD-2-Clause |
 | @tmcw/togeojson | BSD-2-Clause |
