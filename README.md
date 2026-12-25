@@ -33,6 +33,12 @@ Para cualquier profesional que trabaja con muchos archivos a la vez: quien escri
 
 Se instala solo para tu usuario, sin permisos de administrador.
 
+## Pantalla de inicio
+
+![Pantalla de inicio con los últimos archivos en miniatura y las carpetas de trabajo](capturas/inicio.png)
+
+Sin ningún archivo abierto ves lo último que abriste, con miniatura de fotos y videos, y tus otras carpetas. Si ya estás trabajando en una, las demás se abren en otra ventana y no se cierra nada.
+
 ## Visores internos
 
 CuyCode abre estos archivos en sus propios visores, dentro del editor, sin instalar nada más:
@@ -45,7 +51,8 @@ CuyCode abre estos archivos en sus propios visores, dentro del editor, sin insta
 | Excel | `.xlsx` `.xlsm` | Ver hojas grandes con fórmulas y editar celdas |
 | | `.xls` `.ods` | Ver |
 | Tablas | `.csv` `.tsv` | Verlas como hoja de cálculo, con búsqueda |
-| Mapas | `.kml` `.kmz` `.geojson` | Ver sobre imagen satelital; GeoJSON también en coordenadas UTM |
+| Mapas | `.kml` `.kmz` | Ver sobre imagen satelital, dibujar polígonos, líneas y puntos, mover vértices, cambiar colores y ordenar las capas, y guardar con `Ctrl+S` en el mismo archivo |
+| | `.geojson` | Ver, también en coordenadas UTM |
 | Planos | `.dxf` | Encender y apagar capas, leer coordenadas, fondo claro u oscuro |
 | ZIP | `.zip` | Ver lo que contiene sin extraerlo, buscar dentro, abrir un archivo para verlo y sacarlo todo con «Extraer aquí» |
 | Páginas web | `.html` | Vista previa que se recarga al guardar |
@@ -70,7 +77,7 @@ CuyCode abre estos archivos en sus propios visores, dentro del editor, sin insta
     <td align="center">CSV</td>
   </tr>
   <tr>
-    <td><img src="capturas/mapa.jpg" alt="Recorrido en KML sobre imagen satelital"></td>
+    <td><img src="capturas/mapa.jpg" alt="KMZ sobre imagen satelital con sus capas y la ficha de un polígono: área, perímetro y colores"></td>
     <td><img src="capturas/dxf.png" alt="Plano DXF con su panel de capas"></td>
   </tr>
   <tr>
@@ -86,6 +93,14 @@ CuyCode abre estos archivos en sus propios visores, dentro del editor, sin insta
     <td align="center">Gestor de archivos</td>
   </tr>
 </table>
+
+### Mapas KML y KMZ
+
+- **Capas**: las carpetas del archivo, con el área o la longitud de cada elemento. Se muestran, se ocultan, se crean, se renombran y se borran; arrastra un elemento para pasarlo a otra capa.
+- **Dibujar** un polígono, una línea o un punto: el área o la longitud se ve mientras dibujas. Al acercarte al vértice de otro elemento se pega a él, para que los linderos coincidan (con `Alt`, no).
+- **Ficha** de cada elemento: área, perímetro o longitud en UTM WGS84, color, grosor, opacidad, descripción y los datos que ya traía. En una capa, el cambio vale para todo lo que tiene dentro.
+- **Vértices**: arrástralos, añade uno desde los puntos pequeños o quítalo con el clic derecho.
+- Se guarda con `Ctrl+S` dentro del mismo KML o KMZ y se deshace con `Ctrl+Z`. Las fotos, los estilos y los datos que no tocas quedan como estaban. Los mapas de más de 5 MB una vez descomprimidos se abren solo para ver.
 
 Lo que abres desde un ZIP es una copia para ver: no se puede cambiar. Para editarlo, usa primero «Extraer aquí».
 
