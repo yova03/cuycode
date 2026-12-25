@@ -45,10 +45,10 @@ CuyCode abre estos archivos en sus propios visores, dentro del editor, sin insta
 
 | Tipo | Extensiones | Qué puedes hacer |
 |---|---|---|
-| PDF | `.pdf` | Leer con miniaturas o de dos en dos páginas, buscar, seleccionar y copiar texto, girar y modo nocturno. Resaltar, escribir, firmar y poner una imagen, y guardar con `Ctrl+S` |
-| Word | `.docx` | Ver el documento por páginas, casi como en Word (membretes, tablas, notas, ecuaciones), y corregir el texto en su sitio |
+| PDF | `.pdf` | Leer con miniaturas o de dos en dos páginas, buscar, copiar texto y modo nocturno. Con **Editar**: girar, borrar, ordenar, insertar y extraer páginas; resaltar, subrayar, tachar, corregir un texto, rellenar formularios, escribir, firmar, poner imágenes, notas y figuras, y guardar con `Ctrl+S` |
+| Word | `.docx` | Ver el documento por páginas, casi como en Word (membretes, tablas, notas, ecuaciones), y editarlo con su barra: letra, colores, alineación, viñetas, títulos, regla, filas de tabla, imágenes, membrete y pie, buscar y reemplazar |
 | PowerPoint | `.pptx` `.ppsx` | Ver las diapositivas con miniaturas y notas del orador, y buscar |
-| Excel | `.xlsx` `.xlsm` | Ver hojas grandes con fórmulas y editar celdas |
+| Excel | `.xlsx` `.xlsm` | Ver hojas grandes y editarlas con su barra: formatos, bordes, combinar, autosuma, ordenar, inmovilizar, filas y columnas, copiar y pegar. Los totales se recalculan al cambiar un número; lo que no sabe calcular queda marcado para Excel |
 | | `.xls` `.ods` | Ver |
 | Tablas | `.csv` `.tsv` | Verlas como hoja de cálculo, con búsqueda |
 | Mapas | `.kml` `.kmz` | Ver sobre imagen satelital, dibujar polígonos, líneas y puntos, mover vértices, cambiar colores y ordenar las capas, y guardar con `Ctrl+S` en el mismo archivo |
@@ -130,7 +130,7 @@ Si trabajas con varios agentes a la vez, la columna **Terminales** te dice de un
 - Si CuyCode no está a la vista y un agente termina, Windows te avisa (se apaga en el botón de paneles de la terminal).
 - **Retomar** lista tus conversaciones de Claude Code guardadas en el equipo, con su proyecto; marca una o varias y cada una vuelve en su terminal. Con una sola terminal abierta la columna no se muestra: lo encuentras en la flecha junto al **+** o con `Ctrl+Shift+P` › «Retomar conversaciones de Claude».
 - Pestañas y divisiones: `Ctrl+Shift+D` divide a la derecha y `Alt+Shift+D` hacia abajo.
-- **Ctrl+clic** en un nombre o una ruta de archivo que muestre cualquier programa en la terminal (Claude Code, Codex, git, Python…) lo abre en su visor, aunque la ruta tenga espacios o el archivo esté ignorado por `.gitignore`.
+- **Ctrl+clic** en un nombre o una ruta de archivo que muestre cualquier programa en la terminal (Claude Code, Codex, git, Python…) lo abre en su visor y lo señala en el explorador, aunque la ruta tenga espacios, esté partida en varias líneas o el archivo esté ignorado por `.gitignore`. Con el **clic derecho** lo muestras en su carpeta, copias el archivo para pegarlo en WhatsApp o copias su ruta. Los programas (`.exe`, `.bat`…) solo se señalan: no se ejecutan.
 
 ## Extensiones
 
