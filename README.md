@@ -113,6 +113,8 @@ Con el clic derecho sobre los archivos del explorador de CuyCode:
 - **Extraer aquí**: saca el contenido de un ZIP en una carpeta nueva a su lado.
 - **Unir en un PDF**: junta los PDF y fotos (JPG o PNG) que elegiste, en orden por nombre, en un `PDF unido.pdf`. Cada foto va en su propia hoja A4.
 
+**Buscar en todo el equipo.** `Ctrl+Shift+B`, o la lupa del explorador, encuentra archivos y carpetas por su nombre o el de su carpeta, sin tildes y con las palabras en cualquier orden. Busca en tus discos de trabajo, Descargas, Escritorio, Documentos y la carpeta abierta; sin escribir nada, muestra lo último de Descargas. Cada resultado se abre, se pone en la terminal, se copia para WhatsApp o se muestra en su carpeta. La lista de nombres se guarda en tu equipo y no sale de él.
+
 **Copiar y pegar con Windows.** `Ctrl+C` o `Ctrl+X` sobre un archivo del explorador de CuyCode y `Ctrl+V` en una carpeta del Explorador de Windows. También al revés: lo que copias en el Explorador de Windows se pega en CuyCode.
 
 **Arrastrar a otros programas.** Arrastra un archivo desde el explorador de CuyCode a WhatsApp, al correo web o a cualquier página que acepte archivos, y se adjunta el archivo de verdad, sin buscarlo en el Explorador de Windows. Dentro de CuyCode, arrastrar sigue moviendo archivos entre carpetas.
@@ -124,7 +126,7 @@ Con el clic derecho sobre los archivos del explorador de CuyCode:
 Si trabajas con varios agentes a la vez, la columna **Terminales** te dice de un vistazo en qué proyecto está cada uno y qué hace:
 
 - **Un bloque de color por proyecto**, con sus terminales dentro. Con Claude Code, el proyecto se reconoce por los archivos que toca; en las demás, por la carpeta en la que están. Con el clic derecho en el bloque le cambias el nombre o el color.
-- Cada terminal lleva la tarea del agente o su carpeta, en vez de repetir «powershell». El aro que gira: está trabajando. **Ámbar: te espera.** Verde: un comando terminó. `Alt+Shift+T` te lleva a la siguiente que te espera.
+- Cada terminal lleva la tarea del agente o su carpeta, en vez de repetir «powershell». El aro que gira: está trabajando. **«!» ámbar: te espera.** «✓» verde: un comando terminó. `Alt+Shift+T` te lleva a la siguiente que te espera.
 - **Arrastra** una terminal sobre otra para verlas juntas, o sobre otro bloque para cambiarla de proyecto. Con el clic derecho también se abre **en otra ventana**, y desde ahí vuelve cuando quieras.
 - El **+** de cada bloque abre Claude u otra terminal en la carpeta de ese proyecto. Al pie se abren con un clic Claude, Codex, OpenCode o Gemini, si los tienes instalados.
 - Si CuyCode no está a la vista y un agente termina, Windows te avisa (se apaga en el botón de paneles de la terminal).
@@ -140,7 +142,7 @@ Si una extensión publica su archivo `.vsix`, instálalo desde la vista de Exten
 
 ## Actualizaciones
 
-CuyCode revisa cada 4 horas si hay una versión nueva. Si la hay, aparece el botón **Actualizar a x.y.z**, con el cuy, en la barra de abajo: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. Tus conversaciones de Claude Code se recuperan con **Retomar**. También puedes buscarla a mano desde la paleta de comandos (`Ctrl+Shift+P`): «CuyCode: Buscar actualizaciones».
+CuyCode revisa cada 5 minutos si hay una versión nueva. Si la hay, aparece el botón **Actualizar a x.y.z**, con el cuy, en la barra de abajo: al pulsarlo pide confirmación, se descarga, CuyCode se cierra (las terminales se detienen), se actualiza y vuelve a abrirse con lo que tenías abierto. Tus conversaciones de Claude Code se recuperan con **Retomar**. También puedes buscarla a mano desde la paleta de comandos (`Ctrl+Shift+P`): «CuyCode: Buscar actualizaciones».
 
 ## Desinstalar
 
